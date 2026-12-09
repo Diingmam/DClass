@@ -1,0 +1,18 @@
+*.iml
+.gradle/
+/local.properties
+local.properties
+.idea/
+.DS_Store
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.log
+.kotlin/
+
+# 签名材料与本地配置，绝不提交
+keystore.properties
+keystore/
+*.jks
+*.keystore
